@@ -49,8 +49,11 @@ At the end of the semester, we will hold debates between student groups (size of
 **Grading**
 
 Class Participation: 20%
+
 Debate: 30%
+
 Projects and Assignments: 30%
+
 Final Exam: 20%
 
 **Schedule**
